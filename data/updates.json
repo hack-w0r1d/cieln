@@ -2,6 +2,12 @@
   {
     "tool": "スラモン攻略メモ",
     "url": "https://slamon-info.cieln.com/",
+    "message": "キング色の変更/ハート表示切り替えボタンの更新",
+    "date": "2026-12-15T22:24:33Z"
+  },
+  {
+    "tool": "スラモン攻略メモ",
+    "url": "https://slamon-info.cieln.com/",
     "message": "レントサンタにX'mas効果を追加/選択イベントページの使い方に視覚的効果追加",
     "date": "2026-12-14T23:54:05Z"
   },
@@ -376,11 +382,5 @@
     "url": "https://slamon-info.cieln.com/",
     "message": "スキル「押しつぶし」「カチムキン」の情報更新",
     "date": "2026-10-05T09:49:54Z"
-  },
-  {
-    "tool": "スラモン攻略メモ",
-    "url": "https://slamon-info.cieln.com/",
-    "message": "スキル「ドリルスピン」の情報更新",
-    "date": "2026-10-05T03:10:17Z"
   }
 ]
