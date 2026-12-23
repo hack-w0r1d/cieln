@@ -2,6 +2,12 @@
   {
     "tool": "スラモン攻略メモ",
     "url": "https://slamon-info.cieln.com/",
+    "message": "テロップ表示処理更新/ユーザ設定UI更新/ハート表示アニメーション軽減",
+    "date": "2026-12-22T23:39:46Z"
+  },
+  {
+    "tool": "スラモン攻略メモ",
+    "url": "https://slamon-info.cieln.com/",
     "message": "キング色の変更/ハート表示切り替えボタンの更新",
     "date": "2026-12-15T22:24:33Z"
   },
